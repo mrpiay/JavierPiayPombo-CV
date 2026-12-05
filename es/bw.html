@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CV de Javier Piay Pombo · Ciencia, tecnología e ingeniería">
+<title>Javier Piay Pombo · CV (B/N)</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a0f1f; --cyan:#22d3ee; --violet:#8b5cf6; --sun:#f59e0b; --sun2:#f97316; --teal:#14b8a6;
+    --text:#1b2236; --muted:#5d667c; --line:#e4e8f1; --soft:#f5f6fa;
+    --grad:linear-gradient(120deg,var(--cyan),var(--violet));
+    --sungrad:linear-gradient(120deg,#fbbf24,#f97316);
+    --tealgrad:linear-gradient(120deg,#22d3ee,#14b8a6);
+    --vgrad:linear-gradient(120deg,#8b5cf6,#6366f1);
+    --pgrad:linear-gradient(120deg,#8b5cf6,#ec4899);
+    --chain:linear-gradient(90deg,#f59e0b,#f97316 30%,#22d3ee 65%,#8b5cf6);
+    --display:'Space Grotesk','Segoe UI',sans-serif; --body:'Inter','Segoe UI',sans-serif; --mono:'JetBrains Mono',Consolas,monospace;
+  }
+  @page{size:A4;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#d9dce5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:var(--body);color:var(--text);font-size:7.6pt;line-height:1.38}
+  a{color:inherit;text-decoration:none}
+  .page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;margin:0 auto;break-after:page;page-break-after:always}
+  .page:last-of-type{break-after:auto;page-break-after:auto}
+  @media screen{.page{margin:16px auto;box-shadow:0 6px 30px rgba(0,0,0,.18)}}
+  .foot{position:absolute;left:0;right:0;bottom:0;height:2.2mm;background:var(--chain)}
+  .pn{position:absolute;right:12mm;bottom:4.5mm;font-family:var(--mono);font-size:6.2pt;color:#a0a8bd}
+
+  /* HERO */
+  .hero{background:var(--ink);color:#fff;padding:9mm 12mm 6mm;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(circle at 96% 0%,rgba(139,92,246,.55),transparent 40%),
+    radial-gradient(circle at 0% 120%,rgba(245,158,11,.32),transparent 42%),
+    radial-gradient(circle at 50% 130%,rgba(34,211,238,.25),transparent 40%)}
+  .hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.2px);background-size:4.5mm 4.5mm}
+  .hero > *{position:relative;z-index:2}
+  .glyph{position:absolute;right:8mm;top:3mm;z-index:1;font-family:var(--mono);font-weight:700;font-size:100pt;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.09);letter-spacing:-6px}
+  h1{font-family:var(--display);font-weight:700;font-size:36pt;line-height:.95;letter-spacing:-1px}
+  h1 .f{font-weight:400;color:#cfd6ea}
+  h1 .l{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{font-family:var(--mono);font-size:9.4pt;font-weight:700;letter-spacing:2.4px;margin-top:3mm;background:var(--chain);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+  .pitch{font-size:9.4pt;color:#c9d0e3;margin-top:3mm;line-height:1.52;max-width:172mm}
+  .pitch b{color:#fff;font-weight:600}
+  .contact{display:flex;justify-content:space-between;align-items:center;margin-top:5mm;padding:2.2mm 3.2mm;border-radius:2.4mm;background:rgba(10,15,31,.55);border:1px solid rgba(255,255,255,.1);font-size:7.3pt;color:#d6dbea}
+  .contact div{display:flex;align-items:center;gap:1.8mm;white-space:nowrap}
+  .ic{width:4.6mm;height:4.6mm;border-radius:1.2mm;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);flex:none;font-family:var(--mono);font-size:5.8pt;font-weight:700;color:var(--cyan)}
+  .ic svg{width:2.8mm;height:2.8mm;stroke:var(--cyan);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+  .topbar{height:12mm;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 12mm;position:relative;overflow:hidden}
+  .topbar::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0%,rgba(139,92,246,.55),transparent 40%),radial-gradient(circle at 0% 100%,rgba(245,158,11,.3),transparent 35%)}
+  .topbar > *{position:relative}
+  .topbar .nm{font-family:var(--display);font-weight:700;font-size:11pt}
+  .topbar .nm span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .topbar .lk{font-family:var(--mono);font-size:7pt;color:#b9c1da;display:flex;gap:5mm}
+  .topbar .lk b{color:var(--cyan);font-weight:500}
+
+  /* SECTIONS */
+  .sec{padding:5mm 12mm 0}
+  .sec-h{display:flex;align-items:center;gap:2.4mm;margin:0 0 2.6mm}
+  .sec-h .num{font-family:var(--mono);font-size:7pt;font-weight:700;color:var(--violet)}
+  .sec-h h2{font-family:var(--display);font-size:11pt;font-weight:700;color:var(--ink);letter-spacing:.2px;text-transform:uppercase;white-space:nowrap}
+  .sec-h .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .sec-h .links{font-family:var(--mono);font-size:6.6pt;color:var(--muted);white-space:nowrap}
+  .sec-h .links a{color:var(--violet)}
+
+  /* EXPERIENCE */
+  .xp-cols{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+  .era{font-family:var(--mono);font-size:6.3pt;letter-spacing:.7px;text-transform:uppercase;margin:0 0 2mm;display:flex;align-items:center;gap:1.6mm;color:var(--c)}
+  .era b{font-weight:700}
+  .era span{color:var(--muted)}
+  .era::after{content:"";flex:1;height:1px;background:var(--line)}
+  .tl{position:relative;padding-left:4.6mm}
+  .tl::before{content:"";position:absolute;left:1mm;top:1.4mm;bottom:1.4mm;width:1px;background:var(--c)}
+  .col-edu{--c:var(--violet)}
+  .col-sol{--c:var(--sun2)}
+  .col-edu .tl::before{background:linear-gradient(var(--cyan),var(--violet))}
+  .col-sol .tl::before{background:linear-gradient(var(--sun),var(--sun2))}
+  .job{position:relative;margin-bottom:2.5mm}
+  .job::before{content:"";position:absolute;left:-4.6mm;top:.9mm;width:2.2mm;height:2.2mm;border-radius:50%;background:#fff;border:1.5px solid var(--c)}
+  .job.now::before{background:var(--grad);border-color:transparent;box-shadow:0 0 0 1.1mm rgba(34,211,238,.18)}
+  .job .when{font-family:var(--mono);font-size:6.5pt;font-weight:700;color:var(--c)}
+  .job .when span{font-weight:500;opacity:.8}
+  .job h4{font-family:var(--display);font-size:8.6pt;font-weight:700;color:var(--ink);line-height:1.22;margin-top:.2mm}
+  .job p{font-size:7.1pt;color:#333b52;line-height:1.38;margin-top:.3mm}
+  .now-b{display:inline-block;font-family:var(--mono);font-size:5.6pt;font-weight:700;padding:.2mm 1.3mm;border-radius:.8mm;background:var(--grad);color:var(--ink);margin-left:1.2mm;vertical-align:1.5px}
+
+  /* AREAS */
+  .areas{display:grid;grid-template-columns:repeat(4,1fr);gap:2.2mm}
+  .area{border-radius:2.2mm;padding:2.6mm 2.8mm 2.8mm;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
+  .area::before{content:"";position:absolute;left:0;top:0;right:0;height:.9mm;background:var(--g)}
+  .area-h{display:flex;align-items:center;gap:2mm;margin-bottom:1.6mm}
+  .area-ic{width:6.2mm;height:6.2mm;border-radius:1.6mm;background:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
+  .area-ic svg{width:3.7mm;height:3.7mm;stroke:var(--k);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .area h3{font-family:var(--display);font-size:7.8pt;font-weight:700;color:var(--ink);line-height:1.15;text-transform:uppercase;letter-spacing:.3px}
+  .chips{display:flex;flex-wrap:wrap;gap:.9mm}
+  .chip{font-family:var(--mono);font-size:6pt;padding:.35mm 1.4mm;border-radius:1mm;background:var(--soft);border:1px solid var(--line);color:#2b3350;white-space:nowrap}
+  .chip.k{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  /* HIGHLIGHT PROJECTS */
+  .ptiles{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2mm}
+  .pt{border:1px solid var(--line);border-radius:2.2mm;padding:2.6mm 3mm;background:#fff;position:relative;overflow:hidden}
+  .pt::before{content:"";position:absolute;left:0;right:0;top:0;height:.9mm;background:var(--pc)}
+  .pt .n{font-family:var(--display);font-weight:700;font-size:10pt;background:var(--pc);-webkit-background-clip:text;background-clip:text;color:transparent;margin-right:1.2mm}
+  .pt b{font-family:var(--display);font-size:8.6pt;color:var(--ink)}
+  .pt p{font-size:7pt;color:var(--muted);line-height:1.38;margin-top:.8mm}
+  .pt p strong{color:var(--ink)}
+  .pt.star{background:var(--ink);border-color:var(--ink)}
+  .pt.star::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0%,rgba(139,92,246,.5),transparent 60%);pointer-events:none}
+  .pt.star > *{position:relative;z-index:1}
+  .pt.star b{color:#fff}.pt.star p{color:#b9c1da}.pt.star p strong{color:#fbbf24}
+  .prize{display:inline-block;font-family:var(--mono);font-size:5.6pt;font-weight:700;padding:.25mm 1.3mm;border-radius:.8mm;background:var(--sungrad);color:var(--ink);margin-left:1.2mm;vertical-align:1.5px}
+  .plinks{font-family:var(--mono);font-size:6.8pt;color:var(--muted);margin-top:2.4mm;text-align:center}
+  .plinks a{color:var(--violet);font-weight:700}
+
+  /* EDUCATION */
+  .edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2mm}
+  .ed{border-radius:2.2mm;padding:2.4mm 2.8mm;border:1px solid var(--line);background:#fff;position:relative;overflow:hidden}
+  .ed.top{background:var(--ink);border-color:var(--ink);color:#fff}
+  .ed.top::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0%,var(--glow),transparent 60%);pointer-events:none}
+  .ed > *{position:relative;z-index:1}
+  .ed .lv{display:inline-block;font-family:var(--mono);font-size:5.8pt;font-weight:700;letter-spacing:.6px;padding:.25mm 1.3mm;border-radius:.8mm;background:var(--g);color:#fff}
+  .ed h3{font-family:var(--display);font-size:8.8pt;font-weight:700;line-height:1.18;margin-top:1.2mm;color:var(--ink)}
+  .ed.top h3{color:#fff}
+  .ed p{font-size:6.8pt;color:var(--muted);margin-top:.6mm;line-height:1.3}
+  .ed.top p{color:#b9c1da}
+  .ed p i{font-family:var(--mono);font-style:normal;font-weight:700;color:var(--violet)}
+  .ed.top p i{color:var(--cyan)}
+
+  /* TECH */
+  .tech-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm}
+  .tc{border-radius:2.2mm;padding:2.3mm 2.5mm 2.5mm;background:var(--soft);border:1px solid var(--line);position:relative;overflow:hidden}
+  .tc::before{content:"";position:absolute;left:0;right:0;top:0;height:.9mm;background:var(--g)}
+  .tc h3{font-family:var(--display);font-size:7.3pt;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.3px;margin-bottom:1.3mm;line-height:1.15}
+  .tc .inl{font-family:var(--mono);font-size:6.1pt;line-height:1.55;color:#4a5370}
+  .tc .inl b{color:var(--ink)}
+
+  /* PORTFOLIO */
+  .intro{font-size:7.6pt;color:var(--muted);margin:-.8mm 0 2.6mm;font-style:italic}
+  .pf{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+  .grp{margin-bottom:2.4mm}
+  .grp-h{font-family:var(--mono);font-size:6.4pt;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--c);display:flex;align-items:center;gap:1.6mm;margin-bottom:1.3mm}
+  .grp-h::before{content:"";width:2mm;height:2mm;border-radius:.5mm;background:var(--g)}
+  .grp-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .it{border:1px solid var(--line);border-left:1.1mm solid transparent;border-image:none;border-radius:1.8mm;padding:1.7mm 2.5mm;margin-bottom:1.4mm;background:#fff;position:relative}
+  .it::before{content:"";position:absolute;left:-1.1mm;top:-1px;bottom:-1px;width:1.1mm;border-radius:1.8mm 0 0 1.8mm;background:var(--g)}
+  .it b{font-family:var(--display);font-size:8.2pt;color:var(--ink)}
+  .it p{font-size:7pt;color:#3a4258;line-height:1.38;margin-top:.3mm}
+  .it .prize{font-size:5.4pt}
+  .mini-list{display:flex;flex-wrap:wrap;gap:1mm}
+  .mini-list span{font-family:var(--mono);font-size:6.3pt;padding:.5mm 1.6mm;border-radius:1mm;background:var(--soft);border:1px solid var(--line);color:#2b3350}
+  .ai{font-size:7pt;color:#3a4258;line-height:1.36;padding:.9mm 0;border-bottom:1px dashed var(--line)}
+  .ai:last-child{border-bottom:none}
+  .ai b{font-family:var(--display);color:var(--ink);font-size:7.7pt}
+  .full{font-family:var(--mono);font-size:7pt;text-align:right;color:var(--muted);margin-top:.4mm}
+  .full a{color:var(--violet);font-weight:700}
+
+  /* BOTTOM */
+  .b3{display:grid;grid-template-columns:1.25fr 1fr .62fr;gap:6mm}
+  .li{font-size:7.1pt;color:#333b52;margin-bottom:1.3mm;line-height:1.38;display:flex;gap:1.6mm}
+  .li .s{color:var(--sun2);font-weight:700;flex:none}
+  .li b{color:var(--ink);font-weight:600}
+  .ce{margin-bottom:1.6mm}
+  .ce h4{font-family:var(--mono);font-size:6.3pt;font-weight:700;letter-spacing:.7px;color:var(--violet);margin-bottom:.4mm}
+  .ce p{font-size:7.1pt;color:#333b52;line-height:1.42}
+  .langs{border-radius:2.2mm;padding:2.6mm 3mm;background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .langs::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0%,rgba(139,92,246,.5),transparent 60%)}
+  .langs > *{position:relative}
+  .lang{margin-bottom:1.4mm}
+  .lang:last-child{margin-bottom:0}
+  .lang .row{display:flex;justify-content:space-between;align-items:center}
+  .lang b{font-size:7.6pt;font-weight:600}
+  .lang small{display:block;font-family:var(--mono);font-size:6pt;color:#8f98b5}
+  .dots{display:flex;gap:.8mm}
+  .dots i{width:1.8mm;height:1.8mm;border-radius:50%;background:rgba(255,255,255,.18)}
+  .dots i.on{background:var(--grad)}
+  .inl{font-family:var(--mono);font-size:6.2pt;line-height:1.55;color:#4a5370}
+  .inl b{color:var(--ink);font-weight:700}
+  .hero{padding:7.5mm 12mm 5mm !important}
+  h1{font-size:34pt !important}
+  .tagline{margin-top:2.4mm !important}
+  .pitch{font-size:9pt !important;margin-top:2.4mm !important}
+  .contact{margin-top:3.6mm !important;font-size:6.8pt !important;padding:1.8mm 2.6mm !important;gap:2mm}
+  .contact div{gap:1.3mm !important}
+  .job{margin-bottom:1.9mm !important}
+  .area{padding:2.2mm 2.6mm 2.4mm !important}
+  .area-h{margin-bottom:1.2mm !important}
+  .pn{left:12mm;right:auto !important}
+  .pitch{max-width:none !important;font-size:9.6pt !important}
+  section.page + section.page .sec{padding-top:8mm !important}
+  section.page + section.page .tc{padding:3mm 2.8mm 3.2mm !important}
+  section.page + section.page .it{padding:2.2mm 2.8mm !important;margin-bottom:2mm !important}
+  section.page + section.page .grp{margin-bottom:3.4mm !important}
+  section.page + section.page .ai{padding:1.3mm 0 !important}
+  .ptiles{grid-template-columns:repeat(5,1fr) !important;gap:1.8mm !important}
+  .pt{padding:2.4mm 2.4mm !important}
+  .ptiles .pt .n{display:block;margin:0 0 .4mm}
+  .ptiles .pt b{font-size:7.8pt !important;overflow-wrap:anywhere}
+  .ptiles .pt p{font-size:6.8pt !important}
+  .ptiles{grid-template-columns:repeat(2,1fr) !important;gap:2mm 3mm !important}
+  .ptiles .pt{padding:2.2mm 3mm !important}
+  .ptiles .pt .n{display:inline !important;margin:0 1.4mm 0 0 !important}
+  .ptiles .pt b{font-size:8.4pt !important}
+  .ptiles .pt p{font-size:7pt !important;margin-top:.5mm !important}
+  .pcell{border:1px dashed var(--line);border-radius:2.2mm;padding:2.2mm 3mm;display:grid;grid-template-columns:auto 1fr;gap:.8mm 3mm;align-content:center;font-family:var(--mono);font-size:6.8pt}
+  .pcell span{color:var(--muted)}
+  .pcell a{color:var(--violet);font-weight:700}
+  .tech-grid.dig{grid-template-columns:repeat(4,1fr) !important}
+  .tech-grid.dig .inl{font-size:7pt !important;line-height:1.6}
+  .tech-grid.dig h3{font-size:7.8pt !important}
+  /* vertical distribution */
+  section.page{display:flex;flex-direction:column;padding-bottom:11mm}
+  section.page > .sec{margin-top:auto;padding-top:0 !important}
+  section.page > .sec:first-of-type{}
+  /* page 1 breathing */
+  section.page:first-of-type .job{margin-bottom:3.4mm !important}
+  section.page:first-of-type .job p{font-size:7.4pt;line-height:1.45}
+  section.page:first-of-type .job h4{font-size:9pt}
+  section.page:first-of-type .ed{padding:3.6mm 3.4mm !important}
+  section.page:first-of-type .ed h3{font-size:9.6pt}
+  section.page:first-of-type .ed p{font-size:7.3pt}
+  section.page:first-of-type .edu-grid{gap:3mm}
+  section.page:first-of-type .era{margin-bottom:3mm}
+  section.page .sec-h{margin-bottom:3.4mm}
+  /* page 2 breathing */
+  section.page + section.page .tc{padding:3.6mm 3.2mm 4mm !important}
+  section.page + section.page .tech-grid{gap:3mm}
+  section.page + section.page .ptiles .pt{padding:3.2mm 3.6mm !important}
+  section.page + section.page .ptiles{gap:3mm 3.6mm !important}
+  section.page + section.page .ptiles .pt p{font-size:7.4pt !important}
+  section.page + section.page .ptiles .pt b{font-size:9pt !important}
+  section.page + section.page .li{font-size:7.5pt;margin-bottom:2mm}
+  section.page + section.page .ce p{font-size:7.5pt}
+  section.page + section.page .ce{margin-bottom:2.6mm}
+  section.page + section.page .langs{padding:3.4mm 3.4mm}
+  section.page + section.page .lang{margin-bottom:2.2mm}
+  section.page + section.page .tc{padding:4.4mm 3.8mm 5mm !important}
+  section.page + section.page .tc h3{font-size:8.6pt !important;margin-bottom:2mm}
+  section.page + section.page .tech-grid.dig .inl{font-size:7.9pt !important;line-height:1.7}
+  section.page + section.page .ptiles .pt{padding:4.2mm 4.2mm !important}
+  section.page + section.page .ptiles .pt b{font-size:10pt !important}
+  section.page + section.page .ptiles .pt .n{font-size:11pt !important}
+  section.page + section.page .ptiles .pt p{font-size:8pt !important;margin-top:1mm !important}
+  section.page + section.page .pcell{font-size:7.6pt}
+  section.page + section.page .li{font-size:8pt !important;margin-bottom:2.4mm !important}
+  section.page + section.page .ce p{font-size:8pt !important}
+  section.page + section.page .ce h4{font-size:7pt}
+  section.page + section.page .lang b{font-size:8.4pt}
+  section.page + section.page .sec-h h2{font-size:12pt}
+  .cert-grid{display:grid;grid-template-columns:1fr 1.05fr 1fr 1fr;gap:3mm}
+  .cg{border-radius:2.2mm;background:var(--soft);border:1px solid var(--line);padding:2.6mm 2.8mm 2.2mm;position:relative;overflow:hidden;margin-bottom:2.4mm}
+  .cg::before{content:"";position:absolute;left:0;right:0;top:0;height:.9mm;background:var(--g)}
+  .cg h4{font-family:var(--display);font-size:7.8pt;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--ink);margin-bottom:1.4mm;line-height:1.15}
+  .ci{padding:.8mm 0;border-top:1px dashed #dde1ec;line-height:1.3}
+  .ci span{display:block;font-size:6.9pt;color:#333b52}
+  .ci i{font-style:normal;font-family:var(--mono);font-size:5.9pt;color:var(--violet)}
+  .b2{display:grid;grid-template-columns:1fr 52mm;gap:8mm}
+  section.page + section.page .tc{padding:3mm 3.2mm 3.2mm !important}
+  section.page + section.page .tc h3{font-size:8pt !important;margin-bottom:1.4mm}
+  section.page + section.page .tech-grid.dig .inl{font-size:7.3pt !important;line-height:1.6}
+  section.page + section.page .ptiles .pt{padding:2.6mm 3.4mm !important}
+  section.page + section.page .ptiles .pt b{font-size:9pt !important}
+  section.page + section.page .ptiles .pt .n{font-size:10pt !important}
+  section.page + section.page .ptiles .pt p{font-size:7.3pt !important;margin-top:.6mm !important}
+  section.page + section.page .ptiles{gap:2.2mm 3mm !important}
+  section.page + section.page .pcell{font-size:7pt}
+  section.page + section.page .li{font-size:7.4pt !important;margin-bottom:1.4mm !important}
+  section.page + section.page .langs{padding:2.6mm 3mm}
+  section.page + section.page .lang{margin-bottom:1.4mm}
+  section.page + section.page .sec-h h2{font-size:11pt}
+  section.page + section.page .sec-h{margin-bottom:2.6mm}
+  .cg{margin-bottom:2mm}
+  .ci{padding:.65mm 0 !important}
+  .ci span{display:inline !important;font-size:6.8pt !important}
+  .ci i{margin-left:1.2mm;white-space:nowrap}
+  .cg{padding:2.2mm 2.6mm 1.8mm !important;margin-bottom:1.8mm !important}
+  .cg h4{margin-bottom:1mm !important}
+  section.page:first-of-type .job{margin-bottom:5.2mm !important}
+  section.page:first-of-type .job h4{margin-top:.6mm !important}
+  section.page:first-of-type .job p{margin-top:.6mm !important}
+  section.page .sec-h{margin-bottom:5mm !important}
+  section.page + section.page .sec-h{margin-bottom:4.4mm !important}
+  section.page:first-of-type .era{margin-bottom:4.2mm !important}
+  section.page:first-of-type .era{margin-bottom:7mm !important}
+  .cert-grid{align-items:stretch}
+  .cert-grid > div{display:flex;flex-direction:column}
+  .cert-grid > div > .cg:last-child{flex:1;margin-bottom:0 !important}
+
+  /* ===== VERSIÓN BLANCO Y NEGRO PURO (sin grises) ===== */
+  html,body,.page{background:#fff !important}
+  *{color:#000 !important;-webkit-text-fill-color:#000 !important;background-color:transparent !important;background-image:none !important;box-shadow:none !important;text-shadow:none !important;opacity:1 !important;-webkit-text-stroke:0 !important}
+  *,*::before,*::after{border-color:#000 !important}
+  .hero::before,.hero::after,.topbar::before,.ed.top::after,.langs::before,.pt.star::after{display:none !important}
+  .hero,.topbar{background:#000 !important}
+  .hero *,.topbar *{color:#fff !important;-webkit-text-fill-color:#fff !important;border-color:#fff !important}
+  .ic{background:#000 !important;border:1px solid #fff !important}
+  .ic svg{stroke:#fff !important}
+  .contact{background:#000 !important;border:1px solid #fff !important}
+  .pt::before,.tc::before,.cg::before,.it::before,.area::before{background:#000 !important}
+  .foot{background:#000 !important}
+  .tl::before{background:#000 !important}
+  .job::before{background:#fff !important;border:1.5px solid #000 !important}
+  .era::after,.sec-h .rule{background:#000 !important;height:.6px !important}
+  .pt,.tc,.cg,.ed,.langs{background:#fff !important;border:1px solid #000 !important}
+  .ed.top{border:1.8px solid #000 !important}
+  .pcell{border:1px dashed #000 !important}
+  .ci{border-top:.6px dotted #000 !important}
+  .ed .lv,.tag{background:#000 !important;color:#fff !important;-webkit-text-fill-color:#fff !important}
+  .dots i{background:#fff !important;border:1px solid #000 !important}
+  .dots i.on{background:#000 !important}
+  .li .s{color:#000 !important}
+  /* banner página 1 en negativo */
+  .hero{background:#fff !important;border-bottom:none !important}
+  .hero *{color:#000 !important;-webkit-text-fill-color:#000 !important;border-color:#000 !important}
+  .hero .ic{background:#fff !important;border:1px solid #000 !important}
+  .hero .ic svg{stroke:#000 !important}
+  .hero .contact{background:#fff !important;border:1px solid #000 !important}
+  /* sin banner en página 2 */
+  .topbar{display:none !important}
+  section.page + section.page{padding-top:6mm}
+  /* subir sección 02 */
+  section.page:first-of-type > .sec:last-of-type{margin-bottom:9mm}
+  .photo{position:absolute;right:12mm;top:6mm;width:19mm;height:19mm;border-radius:50%;object-fit:cover;filter:grayscale(1) brightness(1.05) contrast(1.08);border:none !important;box-shadow:none !important;z-index:3}
+  /* fichas de formación con el mismo número de líneas */
+  .ed h3{min-height:2.4em}
+  .ed p{white-space:nowrap;font-size:6.9pt !important}
+
+  /* ===== barra web ===== */
+  .webbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 12px;background:rgba(10,15,31,.92);backdrop-filter:blur(6px);font-family:'JetBrains Mono',Consolas,monospace;font-size:12px}
+  .webbar .grp{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px}
+  .webbar .lbl{color:#8f98b5 !important;-webkit-text-fill-color:#8f98b5 !important;padding:0 6px 0 8px}
+  .webbar a{color:#d6dbea !important;-webkit-text-fill-color:#d6dbea !important;text-decoration:none;padding:5px 11px;border-radius:999px;white-space:nowrap}
+  .webbar a.on{background:#f5f6fa !important;color:#0a0f1f !important;-webkit-text-fill-color:#0a0f1f !important;font-weight:700}
+  .webbar a.dl{background:#f97316 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;font-weight:700;padding:6px 14px}
+  .webbar .grp{background-color:#1b2236 !important}
+  .hero .contact{padding:3mm 9mm !important;justify-content:space-between !important;font-size:7.6pt !important}
+  .hero .contact div{gap:2.2mm !important}
+  .webbar{background-color:#0a0f1f !important}
+  #pages-outer{margin:0 auto;overflow:hidden}
+  #pages{transform-origin:top left}
+  @media screen{body{padding-top:56px;overflow-x:hidden}}
+  @media (max-width:600px){.webbar{gap:6px;padding:6px 6px;font-size:11px}.webbar .lbl{display:none}.webbar a{padding:4px 8px}.webbar a.dl{padding:5px 10px}}
+  @media print{.webbar{display:none !important}body{padding-top:0 !important}#pages{transform:none !important;width:auto !important}#pages-outer{height:auto !important;width:auto !important;overflow:visible !important}}
+</style>
+</head>
+<body>
+<nav class="webbar"><div class="grp"><span class="lbl">Idioma</span><a href="../es/bw.html" class="on">ES</a><a href="../en/bw.html">EN</a></div><div class="grp"><span class="lbl">Estilo</span><a href="color.html">Color</a><a href="gray.html">Grises</a><a href="bw.html" class="on">B/N</a></div><div class="grp"><a class="dl" href="../pdf/JavierPiayPombo_CV_ES_bw.pdf" download>&#11015; Descargar PDF</a></div></nav>
+
+<!-- ======================= PÁGINA 1 ======================= -->
+<section class="page">
+  <header class="hero">
+    <img class="photo" src="../assets/avatar.jpg" alt="Javier Piay Pombo">
+    
+    <h1><span class="f">Javier</span> <span class="l">Piay Pombo</span></h1>
+    <div class="tagline">CIENCIA · TECNOLOGÍA · INGENIERÍA</div>
+    <p class="pitch">Más de <b>25 años</b> desarrollando <b>soluciones técnicas, de negocio y de formación</b>, con <b>alcance global e impacto real</b>.</p>
+    <div class="contact">
+      <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Vigo, Pontevedra</div>
+      <div><span class="ic">in</span><a href="https://linkedin.com/in/javierpiay">linkedin.com/in/javierpiay</a></div>
+      <div><span class="ic">gh</span><a href="https://github.com/mrpiay">github.com/mrpiay</a></div>
+      <div><span class="ic"><svg viewBox="0 0 24 24"><polygon points="8 5 19 12 8 19 8 5"/></svg></span><a href="https://youtube.com/@mrpiay">youtube.com/@mrpiay</a></div>
+    </div>
+  </header>
+
+  <div class="sec">
+    <div class="sec-h"><span class="num">01</span><h2>Experiencia profesional</h2><span class="rule"></span></div>
+    <div class="xp-cols">
+      <div class="col-edu">
+        <div class="era"><b>Saber, saber hacer, hacer saber</b><span>· 2017 — actualidad</span></div>
+        <div class="tl">
+          <div class="job"><div class="when">2026 — ACTUALIDAD <span>· NORTEMPO FORMACIÓN · VIGO</span></div>
+            <h4>Docencia y tutoría · CFGS DAM</h4></div>
+          <div class="job"><div class="when">2025 — 2026 <span>· DALLINGTON SCHOOL · MADRID</span></div>
+            <h4>EdTech &amp; AI Lead</h4>
+            <p>Estrategia EdTech e IA, gobernanza tecnológica, formación del profesorado y desarrollo de aplicaciones e iniciativas digitales para el centro.</p></div>
+          <div class="job"><div class="when">2019 — 2025 <span>· O CASTRO BRITISH INTERNATIONAL SCHOOL · VIGO</span></div>
+            <h4>Head of Computer Science · AI Champion</h4>
+            <p>Dirección de departamento y docencia de Computing y Matemáticas (GCSE / A-Level). Innovación educativa, integración de IA y creación del Club de Astronomía.</p></div>
+          <div class="job"><div class="when">2021 — 2026 <span>· AI-ENHANCED LEARNING · AUTÓNOMO</span></div>
+            <h4>AI-Enhanced Learning</h4>
+            <p>Apoyo individualizado a estudiantes de Ingeniería Informática orientado a la consecución de objetivos académicos y profesionales.</p></div>
+          <div class="job"><div class="when">2017 — 2026 <span>· AUTÓNOMO</span></div>
+            <h4>Maker</h4>
+            <p>Programación creativa, computación física y electrónica digital.</p></div>
+          <div class="job"><div class="when">2017 — 2026 <span>· AUTÓNOMO</span></div>
+            <h4>Autor</h4>
+            <p>Sociedad y educación en tiempos de IA.</p></div>
+        </div>
+      </div>
+      <div class="col-sol">
+        <div class="era"><b>Consultoría global</b><span>· 1997 — 2017</span></div>
+        <div class="tl">
+          <div class="job"><div class="when">2015 — 2017 <span>· E·SHAMS · DUBÁI</span></div>
+            <h4>Solar Market &amp; Industry Developer</h4>
+            <p>Desarrollo de plataforma digital y negocio para Shams Dubai (DEWA).</p></div>
+          <div class="job"><div class="when">2012 — 2015 <span>· SAUDI ARAMCO · QEERI · ARABIA SAUDÍ / QATAR</span></div>
+            <h4>Senior Solar Scientist</h4>
+            <p>Investigación y desarrollo de tecnologías termosolares: refrigeración, turbinas, combustibles solares y desalación.</p></div>
+          <div class="job"><div class="when">2008 — 2011 <span>· ALTRAN · eSOLAR · GRUPO COBRA</span></div>
+            <h4>Business Unit Manager CSP · Director de Desarrollo Internacional · CSP Technology Manager</h4>
+            <p>Dirección técnica y desarrollo internacional de proyectos termosolares. Ingeniería de valor, gestión de equipos, desarrollo de negocio y proyectos en Europa, Estados Unidos y otros mercados.</p></div>
+          <div class="job"><div class="when">2006 — 2007 <span>· AEG POWER SOLUTIONS · MADRID</span></div>
+            <h4>Technical Manager PV</h4>
+            <p>Gestión técnica de producto fotovoltaico y adopción de soluciones OEM bajo marca blanca.</p></div>
+          <div class="job"><div class="when">2004 <span>· APIA XXI · SANTANDER</span></div>
+            <h4>Jefe de División</h4>
+            <p>Creación de la división de I+D y servicios energéticos.</p></div>
+          <div class="job"><div class="when">1997 — 2008 <span>· CENSOLAR · SEVILLA</span></div>
+            <h4>Consultor técnico jefe</h4>
+            <p>I+D, ingeniería solar, formación especializada y gestión de calidad ISO 9001. Consejo asesor de la revista <i>Era Solar</i>.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" style="margin-bottom:10mm">
+    <div class="sec-h"><span class="num">02</span><h2>Formación académica</h2><span class="rule"></span></div>
+    <div class="edu-grid">
+      <div class="ed top" style="--g:var(--grad);--glow:rgba(34,211,238,.35)"><span class="lv">MÁSTER</span><h3>Ingeniería Computacional y Matemática</h3><p>Universitat Oberta de Catalunya (UOC)<br><i>2023</i></p></div>
+      <div class="ed top" style="--g:var(--vgrad);--glow:rgba(139,92,246,.45)"><span class="lv">MÁSTER</span><h3>Astronomía y Astrofísica</h3><p>Universidad Internacional de Valencia (VIU)<br><i>2011</i></p></div>
+      <div class="ed top" style="--g:var(--sungrad);--glow:rgba(245,158,11,.35)"><span class="lv">MÁSTER</span><h3>Energías Renovables</h3><p>CIRCE – Universidad de Zaragoza<br><i>2004</i></p></div>
+      <div class="ed" style="--g:linear-gradient(120deg,#f59e0b,#f97316)"><span class="lv">LICENCIATURA</span><h3>Física · Electrónica</h3><p>Universidad de Santiago de Compostela (USC)<br><i>1993</i></p></div>
+      <div class="ed" style="--g:var(--tealgrad)"><span class="lv">CAP</span><h3>Certificado de Aptitud Pedagógica</h3><p>Universidad de Santiago de Compostela<br><i>1994</i></p></div>
+      <div class="ed" style="--g:linear-gradient(120deg,#64748b,#94a3b8)"><span class="lv">ESTUDIOS</span><h3>Ingeniería Técnica Industrial · Electrónica y Automática</h3><p>Universidad de Vigo<br><i>1994–1996</i></p></div>
+    </div>
+  </div>
+
+
+  <div class="pn">01 / 02</div>
+  <div class="foot"></div>
+</section>
+
+<!-- ======================= PÁGINA 2 ======================= -->
+<section class="page">
+  <div class="topbar"><div class="nm">Javier <span>Piay Pombo</span></div><div class="lk"><a href="https://github.com/mrpiay"><b>gh</b> mrpiay</a><a href="https://linkedin.com/in/javierpiay"><b>in</b> javierpiay</a></div></div>
+
+
+  <div class="sec" style="padding-top:6mm">
+    <div class="sec-h"><span class="num">03</span><h2>Tecnologías y herramientas digitales</h2><span class="rule"></span></div>
+    <div class="tech-grid dig">
+      <div class="tc" style="--g:var(--sungrad)"><h3>Programación y desarrollo</h3><div class="inl">Python · Java · JavaScript · C/C++ · Kotlin · Flutter</div></div>
+      <div class="tc" style="--g:var(--grad)"><h3>Inteligencia<br>artificial</h3><div class="inl">Modelos LLM · Agentes de IA · MCP · Redes neuronales</div></div>
+      <div class="tc" style="--g:var(--tealgrad)"><h3>Hardware, sistemas y redes</h3><div class="inl">Microcontroladores · Linux · TCP/IP · Arduino · Raspberry Pi</div></div>
+      <div class="tc" style="--g:var(--vgrad)"><h3>Despliegue y control de versiones</h3><div class="inl">Git · GitHub · Docker · GitHub Actions</div></div>
+    </div>
+  </div>
+
+  <div class="sec" style="padding-top:3.4mm">
+    <div class="sec-h"><span class="num">04</span><h2>Proyectos destacados</h2><span class="rule"></span></div>
+    <div class="ptiles">
+      <div class="pt" style="--pc:var(--sungrad)"><span class="n">01</span><a href="https://hackaday.io/project/162186-sanx-i-microcomputer"><b>SANX-I Microcomputer</b></a>
+        <p>Microordenador educativo: simulador, placa y app. <strong>Tercer premio Ultimate Arduino Global Challenge.</strong></p></div>
+      <div class="pt" style="--pc:var(--tealgrad)"><span class="n">02</span><a href="https://play.google.com/store/apps/details?id=appinventor.ai_prophycom.isotop10"><b>ISOTOP</b></a>
+        <p>Aplicación Android educativa publicada en <strong>Google Play</strong> para el aprendizaje del dibujo isométrico.</p></div>
+      <div class="pt" style="--pc:var(--vgrad)"><span class="n">03</span><a href="https://github.com/mrpiay"><b>TheComputingElevator</b></a>
+        <p>Simulador de CPU y memoria, programación de bajo nivel.</p></div>
+      <div class="pt" style="--pc:linear-gradient(120deg,#f59e0b,#f97316)"><span class="n">04</span><b>Censol 5 · PVmeter</b>
+        <p>Software de ingeniería, dimensionado y monitorización de instalaciones solares.</p></div>
+      <div class="pt" style="--pc:var(--pgrad)"><span class="n">05</span><a href="https://github.com/mrpiay"><b>KnightsKnavesSpies</b></a>
+        <p>Red neuronal MLP de aprendizaje automático para la resolución de acertijos lógicos.</p></div>
+      <div class="pcell"><span>Código y proyectos</span><a href="https://github.com/mrpiay">github.com/mrpiay →</a><span>Demostraciones</span><a href="https://youtube.com/@mrpiay">youtube.com/@mrpiay →</a></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="num">05</span><h2>Certificaciones</h2><span class="rule"></span></div>
+    <div class="cert-grid">
+      <div><div class="cg" style="--g:var(--tealgrad)"><h4>IA en educación</h4><div class="ci"><span>AI for Educators</span><i>Microsoft · 2025</i></div><div class="ci"><span>Generative AI for Educators with Gemini</span><i>Google · 2025</i></div><div class="ci"><span>Una Inteligencia Artificial para aprender</span><i>INTEF · 2023</i></div><div class="ci"><span>Artificial Intelligence Foundations for Educators</span><i>IBM · 2023</i></div></div><div class="cg" style="--g:var(--vgrad)"><h4>IA responsable</h4><div class="ci"><span>Introduction to Responsible AI</span><i>Google · 2023</i></div><div class="ci"><span>Responsible AI: Applying AI Principles with Google Cloud</span><i>Google · 2023</i></div></div></div>
+      <div><div class="cg" style="--g:var(--grad)"><h4>IA generativa y agentes</h4><div class="ci"><span>AI Agents Fundamentals</span><i>Hugging Face · 2025</i></div><div class="ci"><span>Introduction to Generative AI</span><i>Google · 2023</i></div><div class="ci"><span>Introduction to Large Language Models</span><i>Google · 2023</i></div><div class="ci"><span>Generative AI Fundamentals</span><i>Google · 2023</i></div><div class="ci"><span>Build Your Own Chatbot</span><i>IBM · 2023</i></div><div class="ci"><span>Artificial Intelligence Fundamentals</span><i>IBM · 2023</i></div></div></div>
+      <div><div class="cg" style="--g:var(--sungrad)"><h4>Ciberseguridad, web y TI</h4><div class="ci"><span>Cybersecurity Fundamentals</span><i>IBM · 2024</i></div><div class="ci"><span>Web Development Fundamentals: HTML, CSS, JavaScript</span><i>IBM · 2023</i></div><div class="ci"><span>Information Technology Fundamentals</span><i>IBM · 2023</i></div><div class="ci"><span>Explore Emerging Tech: AI, Blockchain, Cybersecurity, Cloud, Data &amp; Analytics, IoT</span><i>IBM · 2023</i></div></div></div>
+      <div><div class="cg" style="--g:var(--pgrad)"><h4>Computación cuántica y blockchain</h4><div class="ci"><span>Introduction to Quantum Computing</span><i>IBM · 2023</i></div><div class="ci"><span>Quantum Computing</span><i>IBM · 2023</i></div><div class="ci"><span>Blockchain – Introduction</span><i>IBM · 2023</i></div><div class="ci"><span>Blockchain – Essentials</span><i>IBM · 2023</i></div><div class="ci"><span>Blockchain – Frameworks &amp; Platforms</span><i>IBM · 2023</i></div></div></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="b2">
+      <div>
+        <div class="sec-h"><span class="num">06</span><h2>Reconocimientos y contribuciones</h2><span class="rule"></span></div>
+        <div class="li"><span class="s">★</span><span><b>Premio a la Excelencia Profesional</b> · Colegio Oficial de Físicos.</span></div>
+        <div class="li"><span class="s">★</span><span><b>Tercer premio</b> · Ultimate Arduino Global Challenge, por SANX-I Microcomputer.</span></div>
+        <div class="li"><span class="s">★</span><span><b>Autor</b> del libro <i>Sistemas Fotovoltaicos: manual del instalador</i> (ASIF) y del curso de posgrado <i style="white-space:nowrap">FV-Expert</i> (UNED).</span></div>
+        <div class="li"><span class="s">★</span><span><b>Revisor técnico</b> en trabajos y proyectos relacionados con Sandia National Laboratories, IDAE y UNED.</span></div>
+      </div>
+      <div>
+        <div class="sec-h"><span class="num">07</span><h2>Idiomas</h2><span class="rule"></span></div>
+        <div class="langs">
+          <div class="lang"><div class="row"><b>Español</b><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div><small>nativo</small></div>
+          <div class="lang"><div class="row"><b>Gallego</b><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div><small>nativo</small></div>
+          <div class="lang"><div class="row"><b>Inglés</b><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div><small>profesional</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pn">02 / 02</div>
+  <div class="foot"></div>
+</section>
+<script>
+(function(){
+  try{localStorage.setItem('cv_lang','es');localStorage.setItem('cv_theme','bw');}catch(e){}
+  var pages=[].slice.call(document.querySelectorAll('section.page'));
+  var outer=document.createElement('div');outer.id='pages-outer';
+  var inner=document.createElement('div');inner.id='pages';
+  pages[0].parentNode.insertBefore(outer,pages[0]);outer.appendChild(inner);
+  pages.forEach(function(p){inner.appendChild(p);});
+  var bar=document.querySelector('.webbar');
+  function fit(){
+    document.body.style.paddingTop=(bar.offsetHeight+8)+'px';
+    var cw=document.documentElement.clientWidth, W=826, z=Math.min(1,cw/W);
+    inner.style.width=W+'px';
+    inner.style.transform=z<1?'scale('+z+')':'none';
+    outer.style.height=(inner.offsetHeight*z)+'px';
+    outer.style.width=(W*z)+'px';
+  }
+  window.addEventListener('resize',fit);window.addEventListener('load',fit);fit();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javier Piay Pombo · CV</title>
+<meta name="description" content="CV de Javier Piay Pombo · Ciencia, tecnología e ingeniería">
+<script>
+(function(){
+  var lang=null,theme=null;
+  try{lang=localStorage.getItem('cv_lang');theme=localStorage.getItem('cv_theme');}catch(e){}
+  var nl=(navigator.language||'en').toLowerCase();
+  if(lang!=='es'&&lang!=='en'){lang=(nl.indexOf('es')===0||nl.indexOf('gl')===0)?'es':'en';}
+  if(['color','gray','bw'].indexOf(theme)<0){theme='color';}
+  location.replace(lang+'/'+theme+'.html');
+})();
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#0a0f1f;color:#e8ecf7;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}a{color:#f97316}</style>
+</head>
+<body>
+<p><a href="es/color.html">Ver CV en español</a> · <a href="en/color.html">View résumé in English</a></p>
+</body>
+</html>
