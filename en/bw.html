@@ -328,6 +328,12 @@
   .ed p{white-space:nowrap;font-size:6.9pt !important}
   /* separar sección 01 del banner */
   section.page:first-of-type > div.sec:nth-of-type(1){margin-top:9mm !important}
+  /* cabeceras de columna en dos líneas: lema y fechas */
+  .era{display:block !important}
+  .era b{display:block;margin-bottom:.8mm}
+  .era span{display:flex !important;align-items:center;gap:1.6mm}
+  .era span::after{content:"";flex:1;height:.6px;background:#000 !important}
+  .era::after{display:none !important}
 
   /* ===== barra web ===== */
   .webbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 12px;background:rgba(10,15,31,.92);backdrop-filter:blur(6px);font-family:'JetBrains Mono',Consolas,monospace;font-size:12px}
@@ -370,7 +376,7 @@
     <div class="sec-h"><span class="num">01</span><h2>Professional experience</h2><span class="rule"></span></div>
     <div class="xp-cols">
       <div class="col-edu">
-        <div class="era"><b>Knowing, doing, sharing</b><span>· 2017 — present</span></div>
+        <div class="era"><b>Knowing, know-how, doing, sharing</b><span>2017 — present</span></div>
         <div class="tl">
           <div class="job"><div class="when">2026 — PRESENT <span>· NORTEMPO FORMACIÓN · VIGO</span></div>
             <h4>Lecturer &amp; Tutor · Higher VET (DAM)</h4></div>
@@ -392,7 +398,7 @@
         </div>
       </div>
       <div class="col-sol">
-        <div class="era"><b>Global consulting</b><span>· 1997 — 2017</span></div>
+        <div class="era"><b>Global consulting</b><span>1997 — 2017</span></div>
         <div class="tl">
           <div class="job"><div class="when">2015 — 2017 <span>· E·SHAMS · DUBAI</span></div>
             <h4>Solar Market &amp; Industry Developer</h4>
