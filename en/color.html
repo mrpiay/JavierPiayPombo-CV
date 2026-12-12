@@ -358,6 +358,20 @@
   .ai-arts li::before{content:"›";position:absolute;left:0;color:var(--pc);font-weight:700}
   .ai-arts li a{color:inherit}
 
+  /* ===== hoja de artículos ===== */
+  section.art-page{display:flex;flex-direction:column}
+  section.art-page > .art-sec{margin-top:0 !important;padding-top:12mm !important;flex:1;min-height:0;display:flex;flex-direction:column}
+  .art-more{font-family:var(--mono);font-size:7pt;color:var(--violet);font-weight:700;white-space:nowrap}
+  .art-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:4.5mm 5mm;flex:1;min-height:0;margin-bottom:9mm}
+  .ac{display:flex;flex-direction:column;min-height:0;border:1px solid var(--line);border-radius:2.4mm;background:var(--soft);overflow:hidden;position:relative;text-decoration:none;color:inherit}
+  .ac::before{content:"";position:absolute;left:0;right:0;top:0;height:1.1mm;background:var(--pc);z-index:2}
+  .ac-img{flex:1;min-height:0;position:relative;overflow:hidden;background:#0a0f1f}
+  .ac-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .ac-b{padding:2.2mm 3.2mm 2.6mm}
+  .ac-k{font-family:var(--mono);font-size:6.2pt;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--pc)}
+  .ac h3{font-family:var(--display);font-size:8.8pt;font-weight:700;color:var(--ink);line-height:1.2;margin:.6mm 0 .8mm}
+  .ac p{font-size:6.9pt;line-height:1.38;color:#4a5370;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
   /* ===== barra web ===== */
   .webbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 12px;background:rgba(10,15,31,.92);backdrop-filter:blur(6px);font-family:'JetBrains Mono',Consolas,monospace;font-size:12px}
   .webbar .grp{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px}
@@ -459,7 +473,7 @@
   </div>
 
 
-  <div class="pn">01 / 04</div>
+  <div class="pn">01 / 05</div>
   <div class="foot"></div>
 </section>
 
@@ -479,17 +493,17 @@
   </div>
 
   <div class="sec" style="padding-top:3.4mm">
-    <div class="sec-h"><span class="num" style="color:#8b5cf6">04</span><h2>AI: adoption, integration and governance</h2><span class="rule"></span></div>
+    <div class="sec-h"><span class="num" style="color:#8b5cf6">04</span><h2>AI Compliance, Governance and Practice</h2><span class="rule"></span></div>
     <div class="ptiles">
-      <div class="pt" style="--pc:#8b5cf6"><span class="n">01</span><b>Tool adoption</b>
-        <p>AI Register and an approval workflow with 7 checks: purpose, institutional edition, data handling, DPIA, age, sources and educational value.</p></div>
-      <div class="pt" style="--pc:#8b5cf6"><span class="n">02</span><b>Classroom integration</b>
-        <p>Four golden rules and “first you, then the AI”; student agreement and AI-use statement, and academic integrity without detectors.</p></div>
-      <div class="pt" style="--pc:#8b5cf6"><span class="n">03</span><b>Governance and compliance</b>
-        <p>Whole-school AI framework aligned with the EU AI Act, GDPR and Spain’s LOPDGDD: roles, governance group and risk by use.</p></div>
-      <div class="pt" style="--pc:#8b5cf6"><span class="n">04</span><b>Training and development</b>
-        <p>Staff AI-literacy training (Art. 4) and annual review; projects with agents, MCP and neural networks.</p></div>
-      <div class="ai-arts" style="--pc:#8b5cf6"><div class="ah"><b>Featured articles</b><a href="https://mrpiay.github.io/my_linkedin_activity/">57 articles and 59 posts →</a></div><ul><li><a href="https://www.linkedin.com/pulse/design-implementation-multi-agent-ai-tutoring-system-e-learning-piay-iig4e">Design &amp; implementation of a multi-agent AI tutoring system for adaptive e-Learning</a></li><li><a href="https://www.linkedin.com/pulse/ai-education-beyond-time-saving-javier-piay-mwjaf">AI in Education: Beyond Time-Saving</a></li><li><a href="https://www.linkedin.com/pulse/inteligencia-artificial-y-educaci%C3%B3n-marco-conceptual-javier-piay-nvsse">Inteligencia Artificial y Educación – Marco Conceptual</a></li><li><a href="https://www.linkedin.com/pulse/ai-enabled-evolution-teaching-learning-practice-javier-piay-9jbvf">AI-Enabled Evolution in Teaching &amp; Learning Practice</a></li><li><a href="https://www.linkedin.com/pulse/simplest-ai-chatbot-vs-agent-javier-piay-tgj8e">The Simplest AI Chatbot vs The Simplest AI Agent</a></li><li><a href="https://www.linkedin.com/pulse/artificial-consciousness-sound-code-javier-piay-hkswf">Artificial Consciousness: The Sound of the Code</a></li></ul></div>
+      <div class="pt" style="--pc:#8b5cf6"><span class="n">01</span><b>Compliance</b>
+        <p><strong>Designed</strong> a whole-school AI framework aligned with the EU AI Act (deployer, Annex III high-risk, Arts. 4, 5, 26 and 50), GDPR and Spain’s LOPDGDD.</p></div>
+      <div class="pt" style="--pc:#8b5cf6"><span class="n">02</span><b>Governance</b>
+        <p><strong>Built</strong> the AI Register, roles, governance group and a 7-check approval workflow: which tools, who checks them, how they are chosen and where a question goes.</p></div>
+      <div class="pt" style="--pc:#8b5cf6"><span class="n">03</span><b>Practice</b>
+        <p><strong>Defined</strong> four staff rules (use, protect, verify, ground) and “first you, then the AI” for students, with a use agreement and academic integrity without detectors.</p></div>
+      <div class="pt" style="--pc:#8b5cf6"><span class="n">04</span><b>Rollout and training</b>
+        <p><strong>Developed</strong> four operational annexes (tools, students, classroom and yearly review) and trained staff in AI literacy.</p></div>
+      <div class="ai-arts" style="--pc:#8b5cf6"><div class="ah"><b>Featured articles</b><a href="https://mrpiay.github.io/my_linkedin_activity/">57 articles and 59 posts →</a></div><ul><li><a href="https://www.linkedin.com/pulse/design-implementation-multi-agent-ai-tutoring-system-e-learning-piay-iig4e/">Design &amp; implementation of a multi-agent AI tutoring system for adaptive e-Learning</a></li><li><a href="https://www.linkedin.com/pulse/inteligencia-artificial-y-educaci%C3%B3n-marco-conceptual-javier-piay-nvsse/">Inteligencia Artificial y Educación – Marco Conceptual</a></li><li><a href="https://www.linkedin.com/pulse/edussi-self-sovereign-identity-education-javier-piay-4acne/">EduSSI: Self-Sovereign Identity in Education</a></li><li><a href="https://www.linkedin.com/pulse/la-chispa-humana-human-spark-javier-piay-wdvde/">La Chispa Humana / The Human Spark</a></li><li><a href="https://www.linkedin.com/pulse/entender-la-realidad-o-navegar-sus-resultados-javier-piay-2bxle/">¿Entender la realidad o navegar sus resultados?</a></li><li><a href="https://www.linkedin.com/pulse/missing-corporate-learning-architect-javier-piay-7jeje/">The (Missing) Corporate Learning Architect</a></li></ul></div>
     </div>
   </div>
 
@@ -522,7 +536,7 @@
     </div>
   </div>
 
-  <div class="pn">02 / 04</div>
+  <div class="pn">02 / 05</div>
   <div class="foot"></div>
 </section>
 
@@ -549,7 +563,7 @@
       </div>
     </div>
   </div>
-  <div class="pn">03 / 04</div>
+  <div class="pn">03 / 05</div>
   <div class="foot"></div>
 </section>
 
@@ -576,7 +590,50 @@
       </div>
     </div>
   </div>
-  <div class="pn">04 / 04</div>
+  <div class="pn">04 / 05</div>
+  <div class="foot"></div>
+</section>
+
+<section class="page art-page">
+  <div class="sec art-sec">
+    <div class="sec-h"><span class="num" style="color:#8b5cf6">10</span><h2>Featured articles</h2><span class="rule"></span></div>
+    <p class="pf-intro">A selection from 57 articles and 59 posts on AI, education, science and thinking. <a class="art-more" href="https://mrpiay.github.io/my_linkedin_activity/">mrpiay.github.io/my_linkedin_activity →</a></p>
+    <div class="art-grid">
+      <a class="ac" href="https://www.linkedin.com/pulse/missing-corporate-learning-architect-javier-piay-7jeje/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art1.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">May 2026 · EN</div><h3>The (Missing) Corporate Learning Architect</h3><p>No organization would break ground on a corporate campus without an architect.</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/las-sombras-del-infinito-javier-piay-lgtxe/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art2.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">May 2026 · ES</div><h3>Las Sombras del Infinito</h3><p>Reflexiones sobre el experimento de los tres polarizadores Existe un experimento óptico tan simple en su ejecución como desconcertante en sus…</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/entender-la-realidad-o-navegar-sus-resultados-javier-piay-2bxle/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art3.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">Apr 2026 · ES</div><h3>¿Entender la realidad o navegar sus resultados?</h3><p>La era de la post-teoría y la nueva alquimia digital En el siglo XVII, la ciencia moderna nació con una ambición radical: el universo tiene un…</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/la-computaci%C3%B3n-cu%C3%A1ntica-y-el-mito-del-paralelismo-javier-piay-i5dae/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art4.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">Apr 2026 · ES</div><h3>La computación cuántica y el mito del paralelismo</h3><p>No es la primera vez que me encuentro con esta frase en ambientes divulgativos: &quot;Un ordenador cuántico prueba todas las soluciones a la vez.&quot;…</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/la-chispa-humana-human-spark-javier-piay-wdvde/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art5.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">Apr 2026 · ES · EN</div><h3>La Chispa Humana / The Human Spark</h3><p>Los Procesos de Selección en Tiempos de la IA 1.</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/design-implementation-multi-agent-ai-tutoring-system-e-learning-piay-iig4e/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art6.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">Feb 2026 · EN</div><h3>Design &amp; implementation of a multi-agent AI tutoring system for adaptive e-Learning</h3><p>e-Learning has a scalability problem.</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/edussi-self-sovereign-identity-education-javier-piay-4acne/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art7.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">Feb 2026 · EN</div><h3>EduSSI: Self-Sovereign Identity in Education</h3><p>Digital transformation in education has accelerated over the past decade, yet identity management in schools and universities often remains…</p></div>
+      </a>
+      <a class="ac" href="https://www.linkedin.com/pulse/inteligencia-artificial-y-educaci%C3%B3n-marco-conceptual-javier-piay-nvsse/" style="--pc:#8b5cf6">
+        <div class="ac-img"><img src="../assets/portfolio/articulos/art8.jpg" alt=""></div>
+        <div class="ac-b"><div class="ac-k">Feb 2026 · ES</div><h3>Inteligencia Artificial y Educación – Marco Conceptual</h3><p>El debate sobre la Inteligencia Artificial en la educación suele plantearse en términos de amenaza o salvación.</p></div>
+      </a>
+    </div>
+  </div>
+  <div class="pn">05 / 05</div>
   <div class="foot"></div>
 </section>
 <script>
