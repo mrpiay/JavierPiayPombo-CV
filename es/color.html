@@ -329,6 +329,25 @@
   .era span::after{content:"";flex:1;height:1px;background:var(--line) !important}
   .era::after{display:none !important}
 
+  /* ===== portfolio visual ===== */
+  section.pf-page{display:flex;flex-direction:column}
+  section.pf-page > .pf-sec{margin-top:0 !important;padding-top:12mm !important;flex:1;min-height:0;display:flex;flex-direction:column}
+  .pf-intro{font-size:8.4pt;color:var(--muted);margin:-1mm 0 5mm}
+  .pf-grid{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:5mm;flex:1;min-height:0;margin-bottom:9mm}
+  .pc{display:grid;grid-template-columns:57% 1fr;min-height:0;border:1px solid var(--line);border-radius:2.6mm;background:var(--soft);overflow:hidden;position:relative}
+  .pc:nth-child(even){grid-template-columns:1fr 57%}
+  .pc:nth-child(even) .pc-img{order:2;border-right:none;border-left:1px solid var(--line)}
+  .pc::before{content:"";position:absolute;left:0;right:0;top:0;height:1.1mm;background:var(--pc);z-index:2}
+  .pc-img{min-height:0;background:#fff;position:relative;overflow:hidden;border-right:1px solid var(--line)}
+  .pc-img img{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .pc-img.cover img{object-fit:cover}
+  .pc-img.contain img{object-fit:contain;padding:2mm;box-sizing:border-box}
+  .pc-body{padding:4mm 5mm 3.5mm;display:flex;flex-direction:column;justify-content:center}
+  .pc-k{font-family:var(--mono);font-size:6.4pt;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--pc)}
+  .pc h3{font-family:var(--display);font-size:12pt;font-weight:700;color:var(--ink);margin:1mm 0 1.6mm;line-height:1.15}
+  .pc p{font-size:8pt;line-height:1.5;color:#333b52}
+  .pc-t{font-family:var(--mono);font-size:6.6pt;color:var(--muted);margin-top:2.4mm;padding-top:2mm;border-top:1px dashed var(--line)}
+
   /* ===== barra web ===== */
   .webbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 12px;background:rgba(10,15,31,.92);backdrop-filter:blur(6px);font-family:'JetBrains Mono',Consolas,monospace;font-size:12px}
   .webbar .grp{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px}
@@ -348,7 +367,7 @@
 </style>
 </head>
 <body>
-<nav class="webbar"><div class="grp"><span class="lbl">Idioma</span><a href="../es/color.html" class="on">ES</a><a href="../en/color.html">EN</a></div><div class="grp"><span class="lbl">Estilo</span><a href="color.html" class="on">Color</a><a href="gray.html">Grises</a><a href="bw.html">B/N</a></div><div class="grp"><a class="dl" href="../pdf/JavierPiayPombo_CV_ES_color.pdf" download>&#11015; Descargar PDF</a></div></nav>
+<nav class="webbar"><div class="grp"><span class="lbl">Idioma</span><a href="../es/color.html" class="on">ES</a><a href="../en/color.html">EN</a></div><div class="grp"><span class="lbl">Estilo</span><a href="color.html" class="on">Color</a><a href="gray.html">Grises</a></div><div class="grp"><a class="dl" href="../pdf/JavierPiayPombo_CV_ES_color.pdf" download>&#11015; Descargar PDF</a></div></nav>
 
 <!-- ======================= PÁGINA 1 ======================= -->
 <section class="page">
@@ -430,7 +449,7 @@
   </div>
 
 
-  <div class="pn">01 / 02</div>
+  <div class="pn">01 / 04</div>
   <div class="foot"></div>
 </section>
 
@@ -495,7 +514,61 @@
     </div>
   </div>
 
-  <div class="pn">02 / 02</div>
+  <div class="pn">02 / 04</div>
+  <div class="foot"></div>
+</section>
+
+<section class="page pf-page">
+  <div class="sec pf-sec">
+    <div class="sec-h"><span class="num" style="color:#8b5cf6">08</span><h2>Portfolio I · Productos y sistemas</h2><span class="rule"></span></div>
+    <p class="pf-intro">Hardware, aplicaciones y sistemas propios en uso real.</p>
+    <div class="pf-grid">
+      <div class="pc" style="--pc:#8b5cf6">
+        <div class="pc-img cover"><img src="../assets/portfolio/sanx1.jpg" alt="SANX-I Microcomputer"></div>
+        <div class="pc-body"><div class="pc-k">Hardware educativo · open source</div><h3>SANX-I Microcomputer</h3><p>Microordenador educativo con ISA propia: placa entrenadora, simulador en Logisim y app Android. Tercer premio Ultimate Arduino Global Challenge.</p><div class="pc-t">Arduino Nano · C/C++ · Logisim · App Inventor</div></div>
+      </div>
+      <div class="pc" style="--pc:#8b5cf6">
+        <div class="pc-img cover"><img src="../assets/portfolio/isotop.png" alt="ISOTOP"></div>
+        <div class="pc-body"><div class="pc-k">App Android · Google Play</div><h3>ISOTOP</h3><p>Dibujo isométrico en el aula: construcción con bloques, vistas automáticas en planta, alzado y perfil, y exportación a SVG.</p><div class="pc-t">MIT App Inventor · JavaScript · SVG</div></div>
+      </div>
+      <div class="pc" style="--pc:#8b5cf6">
+        <div class="pc-img cover"><img src="../assets/portfolio/medallians.png" alt="MeDALLians"></div>
+        <div class="pc-body"><div class="pc-k">Sistema cliente-servidor · centro educativo</div><h3>MeDALLians</h3><p>Marcador en tiempo real de la competición entre casas, con servidor Python en Raspberry Pi y puntos recogidos desde Microsoft Forms.</p><div class="pc-t">Python · API REST · SSE · Raspberry Pi · Power Automate</div></div>
+      </div>
+      <div class="pc" style="--pc:#8b5cf6">
+        <div class="pc-img cover"><img src="../assets/portfolio/dallingtone.png" alt="Dallington ONE"></div>
+        <div class="pc-body"><div class="pc-k">Plataforma en Microsoft Teams</div><h3>Dallington ONE</h3><p>Gestión del aula de informática: reservas, incidencias con seguimiento de estado y módulo de IA para el profesorado.</p><div class="pc-t">Power Apps · Microsoft Teams · Microsoft 365</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pn">03 / 04</div>
+  <div class="foot"></div>
+</section>
+
+<section class="page pf-page">
+  <div class="sec pf-sec">
+    <div class="sec-h"><span class="num" style="color:#f97316">09</span><h2>Portfolio II · Simulación e ingeniería</h2><span class="rule"></span></div>
+    <p class="pf-intro">Simuladores educativos e ingeniería termosolar.</p>
+    <div class="pf-grid">
+      <div class="pc" style="--pc:#f97316">
+        <div class="pc-img contain"><img src="../assets/portfolio/desktop_computer.png" alt="TheDesktopComputerSimulator"></div>
+        <div class="pc-body"><div class="pc-k">Simulador educativo</div><h3>TheDesktopComputerSimulator</h3><p>Un ordenador representado con los pupitres del aula: instrucciones, CPU, entrada, salida y memoria de datos.</p><div class="pc-t">HTML · JavaScript</div></div>
+      </div>
+      <div class="pc" style="--pc:#f97316">
+        <div class="pc-img cover"><img src="../assets/portfolio/simulan.png" alt="SimuLAN"></div>
+        <div class="pc-body"><div class="pc-k">Simulador de redes</div><h3>SimuLAN</h3><p>Diseño de topologías con subnetting, VLAN y ACL, configuración de dispositivos y terminal integrado.</p><div class="pc-t">HTML · JavaScript</div></div>
+      </div>
+      <div class="pc" style="--pc:#f97316">
+        <div class="pc-img contain"><img src="../assets/portfolio/solar1.jpg" alt="DohaSOL"></div>
+        <div class="pc-body"><div class="pc-k">I+D termosolar · QEERI (Qatar)</div><h3>DohaSOL</h3><p>Modelo de planta de ensayo termosolar para generación eléctrica combinada con desalación de agua de mar.</p><div class="pc-t">Modelado termodinámico · Simulación de plantas</div></div>
+      </div>
+      <div class="pc" style="--pc:#f97316">
+        <div class="pc-img cover"><img src="../assets/portfolio/solar2.jpg" alt="Campos de heliostatos"></div>
+        <div class="pc-body"><div class="pc-k">Ingeniería termosolar · eSolar</div><h3>Campos de heliostatos</h3><p>Diseño y disposición 3D de campos de heliostatos para centrales termosolares de torre.</p><div class="pc-t">Diseño 3D · Software de ingeniería</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pn">04 / 04</div>
   <div class="foot"></div>
 </section>
 <script>

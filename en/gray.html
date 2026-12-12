@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Résumé of Javier Piay Pombo · Science, technology and engineering">
-<title>Javier Piay Pombo · Résumé (gris)</title>
+<meta name="description" content="CV of Javier Piay Pombo · Science, technology and engineering">
+<title>Javier Piay Pombo · CV</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -342,6 +342,26 @@
   .era span::after{content:"";flex:1;height:1px;background:var(--line) !important}
   .era::after{display:none !important}
 
+  /* ===== portfolio visual ===== */
+  section.pf-page{display:flex;flex-direction:column}
+  section.pf-page > .pf-sec{margin-top:0 !important;padding-top:12mm !important;flex:1;min-height:0;display:flex;flex-direction:column}
+  .pf-intro{font-size:8.4pt;color:var(--muted);margin:-1mm 0 5mm}
+  .pf-grid{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:5mm;flex:1;min-height:0;margin-bottom:9mm}
+  .pc{display:grid;grid-template-columns:57% 1fr;min-height:0;border:1px solid var(--line);border-radius:2.6mm;background:var(--soft);overflow:hidden;position:relative}
+  .pc:nth-child(even){grid-template-columns:1fr 57%}
+  .pc:nth-child(even) .pc-img{order:2;border-right:none;border-left:1px solid var(--line)}
+  .pc::before{content:"";position:absolute;left:0;right:0;top:0;height:1.1mm;background:var(--pc);z-index:2}
+  .pc-img{min-height:0;background:#fff;position:relative;overflow:hidden;border-right:1px solid var(--line)}
+  .pc-img img{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .pc-img.cover img{object-fit:cover}
+  .pc-img.contain img{object-fit:contain;padding:2mm;box-sizing:border-box}
+  .pc-body{padding:4mm 5mm 3.5mm;display:flex;flex-direction:column;justify-content:center}
+  .pc-k{font-family:var(--mono);font-size:6.4pt;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--pc)}
+  .pc h3{font-family:var(--display);font-size:12pt;font-weight:700;color:var(--ink);margin:1mm 0 1.6mm;line-height:1.15}
+  .pc p{font-size:8pt;line-height:1.5;color:#333b52}
+  .pc-t{font-family:var(--mono);font-size:6.6pt;color:var(--muted);margin-top:2.4mm;padding-top:2mm;border-top:1px dashed var(--line)}
+  .pc-img img{filter:grayscale(1)}
+
   /* ===== barra web ===== */
   .webbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:8px 12px;background:rgba(10,15,31,.92);backdrop-filter:blur(6px);font-family:'JetBrains Mono',Consolas,monospace;font-size:12px}
   .webbar .grp{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px}
@@ -361,7 +381,7 @@
 </style>
 </head>
 <body>
-<nav class="webbar"><div class="grp"><span class="lbl">Language</span><a href="../es/gray.html">ES</a><a href="../en/gray.html" class="on">EN</a></div><div class="grp"><span class="lbl">Style</span><a href="color.html">Colour</a><a href="gray.html" class="on">Grey</a><a href="bw.html">B/W</a></div><div class="grp"><a class="dl" href="../pdf/JavierPiayPombo_CV_EN_gray.pdf" download>&#11015; Download PDF</a></div></nav>
+<nav class="webbar"><div class="grp"><span class="lbl">Language</span><a href="../es/gray.html">ES</a><a href="../en/gray.html" class="on">EN</a></div><div class="grp"><span class="lbl">Style</span><a href="color.html">Colour</a><a href="gray.html" class="on">Grey</a></div><div class="grp"><a class="dl" href="../pdf/JavierPiayPombo_CV_EN_gray.pdf" download>&#11015; Download PDF</a></div></nav>
 
 <!-- ======================= PÁGINA 1 ======================= -->
 <section class="page">
@@ -443,7 +463,7 @@
   </div>
 
 
-  <div class="pn">01 / 02</div>
+  <div class="pn">01 / 04</div>
   <div class="foot"></div>
 </section>
 
@@ -508,7 +528,61 @@
     </div>
   </div>
 
-  <div class="pn">02 / 02</div>
+  <div class="pn">02 / 04</div>
+  <div class="foot"></div>
+</section>
+
+<section class="page pf-page">
+  <div class="sec pf-sec">
+    <div class="sec-h"><span class="num" style="color:#7c7c7c">08</span><h2>Portfolio I · Products and systems</h2><span class="rule"></span></div>
+    <p class="pf-intro">In-house hardware, apps and systems in real-world use.</p>
+    <div class="pf-grid">
+      <div class="pc" style="--pc:#7c7c7c">
+        <div class="pc-img cover"><img src="../assets/portfolio/sanx1.jpg" alt="SANX-I Microcomputer"></div>
+        <div class="pc-body"><div class="pc-k">Educational hardware · open source</div><h3>SANX-I Microcomputer</h3><p>Educational microcomputer with its own ISA: trainer board, Logisim simulator and Android app. Third prize, Ultimate Arduino Global Challenge.</p><div class="pc-t">Arduino Nano · C/C++ · Logisim · App Inventor</div></div>
+      </div>
+      <div class="pc" style="--pc:#7c7c7c">
+        <div class="pc-img cover"><img src="../assets/portfolio/isotop.png" alt="ISOTOP"></div>
+        <div class="pc-body"><div class="pc-k">Android app · Google Play</div><h3>ISOTOP</h3><p>Isometric drawing in the classroom: block-based modelling, automatic plan, front and side views, and SVG export.</p><div class="pc-t">MIT App Inventor · JavaScript · SVG</div></div>
+      </div>
+      <div class="pc" style="--pc:#7c7c7c">
+        <div class="pc-img cover"><img src="../assets/portfolio/medallians.png" alt="MeDALLians"></div>
+        <div class="pc-body"><div class="pc-k">Client-server system · school</div><h3>MeDALLians</h3><p>Real-time scoreboard for the inter-house competition, with a Python server on Raspberry Pi and points collected from Microsoft Forms.</p><div class="pc-t">Python · REST API · SSE · Raspberry Pi · Power Automate</div></div>
+      </div>
+      <div class="pc" style="--pc:#7c7c7c">
+        <div class="pc-img cover"><img src="../assets/portfolio/dallingtone.png" alt="Dallington ONE"></div>
+        <div class="pc-body"><div class="pc-k">Microsoft Teams platform</div><h3>Dallington ONE</h3><p>IT lab management: bookings, issue tracking with status workflow and an AI module for teaching staff.</p><div class="pc-t">Power Apps · Microsoft Teams · Microsoft 365</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pn">03 / 04</div>
+  <div class="foot"></div>
+</section>
+
+<section class="page pf-page">
+  <div class="sec pf-sec">
+    <div class="sec-h"><span class="num" style="color:#909090">09</span><h2>Portfolio II · Simulation and engineering</h2><span class="rule"></span></div>
+    <p class="pf-intro">Educational simulators and solar thermal engineering.</p>
+    <div class="pf-grid">
+      <div class="pc" style="--pc:#909090">
+        <div class="pc-img contain"><img src="../assets/portfolio/desktop_computer.png" alt="TheDesktopComputerSimulator"></div>
+        <div class="pc-body"><div class="pc-k">Educational simulator</div><h3>TheDesktopComputerSimulator</h3><p>A computer represented with classroom desks: instructions, CPU, input, output and data memory.</p><div class="pc-t">HTML · JavaScript</div></div>
+      </div>
+      <div class="pc" style="--pc:#909090">
+        <div class="pc-img cover"><img src="../assets/portfolio/simulan.png" alt="SimuLAN"></div>
+        <div class="pc-body"><div class="pc-k">Network simulator</div><h3>SimuLAN</h3><p>Topology design with subnetting, VLANs and ACLs, device configuration and a built-in terminal.</p><div class="pc-t">HTML · JavaScript</div></div>
+      </div>
+      <div class="pc" style="--pc:#909090">
+        <div class="pc-img contain"><img src="../assets/portfolio/solar1.jpg" alt="DohaSOL"></div>
+        <div class="pc-body"><div class="pc-k">Solar thermal R&amp;D · QEERI (Qatar)</div><h3>DohaSOL</h3><p>Model of a solar thermal test facility for combined power generation and seawater desalination.</p><div class="pc-t">Thermodynamic modelling · Plant simulation</div></div>
+      </div>
+      <div class="pc" style="--pc:#909090">
+        <div class="pc-img cover"><img src="../assets/portfolio/solar2.jpg" alt="Heliostat fields"></div>
+        <div class="pc-body"><div class="pc-k">Solar thermal engineering · eSolar</div><h3>Heliostat fields</h3><p>3D design and layout of heliostat fields for solar power tower plants.</p><div class="pc-t">3D design · Engineering software</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pn">04 / 04</div>
   <div class="foot"></div>
 </section>
 <script>
